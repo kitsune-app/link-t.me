@@ -1,6 +1,7 @@
 {
     "version": 1,
     "images": [
+        "antibug.png",
         "01_fechar.png",
         "02_kick.png",
         "03_skip.png"
